@@ -1,0 +1,29 @@
+h1 {
+    color: rgb(86, 63, 5);
+    text-align: center;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+body {
+    background-color: white;
+    background-image:url(image/2.jpg);
+    background-size: cover;
+}
+p {
+    font-size: 18px;
+    color: #ac500b;
+}
+a {
+    color:black;
+    text-decoration: none;
+    hover: underline;
+    font-size: large;
+    
+}
+table {
+   text-emphasis: none;
+    border: 2px solid black;
+ margin: auto;
+}
